@@ -1,0 +1,45 @@
+.Banner{
+    background: linear-gradient(rgb(227, 188, 227) , white , white);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    height:60vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px; 
+    padding: 0 20px;
+}
+.Left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    text-align: left; 
+    max-width: 400px;
+}
+.left h1{
+    white-space: nowrap;
+    font-size: 37px;        
+} 
+.left h3{
+    font-size: 28px;
+}
+.Right {
+    display: flex;
+    align-items: center; 
+}
+.Right img {
+    width: 200px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); 
+}
+
+.Cat-items{
+    margin-top: 20px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}

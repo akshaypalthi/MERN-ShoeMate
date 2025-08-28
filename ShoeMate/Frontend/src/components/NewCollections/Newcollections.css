@@ -1,0 +1,72 @@
+.Hero {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 300px; 
+    padding: 0 20px;    
+    background-color: #f5f5f5; 
+}
+
+.left {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    text-align: left; 
+    max-width: 400px; 
+}
+
+.collection {
+    display: flex;
+    align-items: center;
+    gap: 15px; /* Reduced gap for better layout */
+}
+
+.collection img {
+    width: 80px; /* Adjusted width */
+}
+
+.collection h4 {
+    font-size: 60px; /* Smaller font size */
+    color: #333; /* Dark color for better readability */
+    font-weight: bold; /* Bold for emphasis */
+}
+
+.description {
+    font-size: 24px; /* Adjusted font size */
+    color: #666; /* Grey color for description */
+    margin-bottom: 20px; /* Space below description */
+}
+
+.shop-button {
+    padding: 10px 20px; /* Button padding */
+    background-color: #ff5722; /* Button color */
+    color: white; /* Text color */
+    border: none; /* Remove border */
+    border-radius: 5px; /* Rounded corners */
+    font-size: 18px; /* Font size */
+    cursor: pointer; /* Pointer on hover */
+    transition: background-color 0.3s; /* Transition effect */
+}
+
+.shop-button:hover {
+    background-color: #e64a19; /* Darker shade on hover */
+}
+
+.right {
+    display: flex;
+    align-items: center; 
+}
+
+.right img {
+    width: 350px; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); 
+}
+.right img:hover{
+    transform: scale(1.12);
+    transition: 0.6s;
+    width: 370px;
+}
+

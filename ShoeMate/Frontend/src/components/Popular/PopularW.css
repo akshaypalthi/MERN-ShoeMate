@@ -1,0 +1,23 @@
+
+.popular-items{
+    margin-top: 20px;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 50px;
+}
+.popular-container h2{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 30px;
+}
+.popular-container hr {
+    width: 100px;     
+    height: 2px;
+    background-color: #000;
+    border-radius: 10px;     
+    margin: 10px auto;  
+    border: 1px solid #000;
+}
